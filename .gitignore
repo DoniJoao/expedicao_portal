@@ -1,0 +1,28 @@
+# Configuração sensível (credenciais reais)
+app/config/database.local.php
+
+# Variáveis de ambiente
+.env
+.env.*
+
+# Dumps de banco com dados reais
+*.sql
+!planejamento/*.sql
+
+# Logs e temporários
+*.log
+*.tmp
+*.bak
+
+# Uploads (futuro: anexos, XML de NF)
+uploads/
+
+# Dependências (se um dia usar Composer)
+vendor/
+
+# Editores e sistema
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store
